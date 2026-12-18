@@ -13,9 +13,6 @@
   <a href="https://github.com/Mohamed224466">
     <img src="https://img.shields.io/badge/GitHub-Mohamed224466-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://elnabawey.com">
-    <img src="https://img.shields.io/badge/Featured_Site-elnabawey.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Website" />
-  </a>
 </p>
 
 ---
@@ -78,7 +75,6 @@ Hi, I'm **Mohamed Ibrahem** — a **Full-Stack Web & Mobile App Developer** base
 | [**Maqala Galaa**](https://github.com/Mohamed224466/maqala-galaa) | Full-stack web platform with a Laravel backend, SQL database, and custom frontend. | `PHP` `Laravel` `Blade` `SQL` `JS` |
 | [**Smart Lecture Notes**](https://github.com/Mohamed224466/notes) | Interactive smart lecture notes and study assistant web app with modern dark UI. | `HTML` `Tailwind CSS` `JavaScript` |
 | [**File #113**](https://github.com/Mohamed224466/malaf-raqm113) | Interactive Arabic detective investigation web game with multimedia evidence lightbox. | `JavaScript` `HTML5` `CSS3` |
-| [**Al-Nabawey Platform**](https://elnabawey.com) | Live educational platform for Arabic language courses, video lessons, and digital books. | `HTML5` `CSS3` `JavaScript` |
 
 ---
 
