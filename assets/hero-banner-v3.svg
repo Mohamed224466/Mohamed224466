@@ -73,7 +73,7 @@
       Full-Stack Web &amp; Expo Mobile Engineer
     </text>
     <text x="46" y="184" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
-      Shipping offline-first Android apps, custom admin dashboards &amp; fast production websites.
+      Shipping offline-first Android apps, live web demos &amp; fast full-stack production systems.
     </text>
 
     <!-- Bottom 3-Column Proof Strip -->
@@ -81,8 +81,8 @@
 
     <!-- Metric 1 -->
     <text x="44" y="246" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">FLAGSHIP MOBILE</text>
-    <text x="44" y="270" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Nabd AI (MedReminder)</text>
-    <text x="44" y="289" fill="#64748B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Expo 57 · RN 0.86 · 10 Languages</text>
+    <text x="44" y="270" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Nabd AI · Health App</text>
+    <text x="44" y="289" fill="#64748B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Android APK + Live Web App</text>
 
     <line x1="262" y1="234" x2="262" y2="290" stroke="#1E293B" stroke-width="1" />
 
@@ -98,10 +98,9 @@
     <text x="508" y="270" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Node · React · Laravel</text>
     <text x="508" y="289" fill="#64748B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">APIs · Admin CMS · Cloudflare</text>
 
-    <!-- Right-Side Minimalist Mobile Device Preview (Nabd AI) - Absolute Coordinates (x=744..956, y=28..292) -->
+    <!-- Right-Side Minimalist Mobile Device Preview (Nabd AI) -->
     <rect x="744" y="28" width="212" height="264" rx="26" fill="#0B1120" stroke="#334155" stroke-width="2" />
     <rect x="751" y="35" width="198" height="250" rx="20" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
-    <!-- Top Notch -->
     <rect x="818" y="42" width="64" height="6" rx="3" fill="#1E293B" />
 
     <!-- App Header inside Phone -->
@@ -109,7 +108,7 @@
     <circle cx="782" cy="82" r="10" fill="url(#phoneAccent)" />
     <path d="M777 82 L780.5 82 L782 77.5 L784 86.5 L785.5 82 L787.5 82" stroke="#070B14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
     <text x="800" y="79" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">Nabd AI · v1.0.1</text>
-    <text x="800" y="93" fill="#38BDF8" font-family="Consolas, monospace" font-size="9.5">OFFLINE-FIRST · EXPO</text>
+    <text x="800" y="93" fill="#38BDF8" font-family="Consolas, monospace" font-size="9.5">LIVE WEB &amp; ANDROID</text>
 
     <!-- Active Medication Alarm Card -->
     <rect class="glowPulse" x="764" y="116" width="172" height="76" rx="12" fill="#132238" stroke="#10B981" stroke-width="1.2" />
@@ -129,7 +128,7 @@
 
     <!-- Bottom Action Pill -->
     <rect x="764" y="257" width="172" height="18" rx="9" fill="url(#phoneAccent)" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.35" />
-    <text x="850" y="269" text-anchor="middle" fill="#BAE6FD" font-family="Consolas, monospace" font-size="9" font-weight="700">STANDALONE ANDROID APK</text>
+    <text x="850" y="269" text-anchor="middle" fill="#BAE6FD" font-family="Consolas, monospace" font-size="9" font-weight="700">CLICK TO TRY LIVE APP →</text>
   </g>
 
   <!-- Crisp Outer Border -->
