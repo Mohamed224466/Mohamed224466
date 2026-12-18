@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/Mohamed224466/MedReminder">
-    <img src="./assets/hero-banner.svg" alt="Mohamed Ibrahem — Full-Stack Web & Expo Mobile Engineer" width="100%" />
+    <img src="./assets/hero-banner-v2.svg" alt="Mohamed Ibrahem — Full-Stack Web & Expo Mobile Engineer" width="100%" />
   </a>
 </div>
 
