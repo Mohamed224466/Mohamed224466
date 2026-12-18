@@ -1,0 +1,125 @@
+<svg width="1000" height="430" viewBox="0 0 1000 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1000" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080C15" />
+      <stop offset="100%" stop-color="#0D1424" />
+    </linearGradient>
+    <linearGradient id="flagshipGlow" x1="0" y1="0" x2="540" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1C33" />
+      <stop offset="100%" stop-color="#0B1322" />
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1.5" y="1.5" width="997" height="427" rx="18" fill="url(#sbg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Section Header -->
+  <text x="36" y="42" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">01 // SELECTED SHIPPED WORK</text>
+  <rect x="782" y="24" width="182" height="24" rx="12" fill="#111827" stroke="#1E293B" />
+  <text x="873" y="40" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5" font-weight="600">MOBILE &amp; FULL-STACK</text>
+  <line x1="36" y1="58" x2="964" y2="58" stroke="#1E293B" stroke-width="1" />
+
+  <!-- CARD 1: FLAGSHIP (LEFT LARGE BENTO) -->
+  <g transform="translate(36, 76)">
+    <rect width="540" height="320" rx="14" fill="url(#flagshipGlow)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="1" y="1" width="538" height="4" rx="2" fill="url(#accentCyan)" />
+
+    <!-- Top Badges -->
+    <rect x="24" y="24" width="176" height="24" rx="6" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.45" />
+    <text x="112" y="40" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, monospace" font-size="10.5" font-weight="700">FLAGSHIP MOBILE APP</text>
+
+    <rect x="448" y="24" width="68" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35" />
+    <text x="482" y="40" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="10.5" font-weight="700">v1.0.1</text>
+
+    <!-- Title & Pitch -->
+    <text x="24" y="84" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800">Nabd AI — MedReminder</text>
+    <text x="24" y="110" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13.5">Offline-first Arabic medication reminder &amp; personal health assistant</text>
+    <text x="24" y="129" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13.5">engineered for standalone Android APKs with zero cloud dependency.</text>
+
+    <!-- 3 Feature Sub-Cards -->
+    <rect x="24" y="150" width="492" height="34" rx="8" fill="#0B1120" stroke="#1E293B" />
+    <circle cx="40" cy="167" r="3.5" fill="#38BDF8" />
+    <text x="54" y="171" fill="#E2E8F0" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Lockscreen Exact Alarms</text>
+    <text x="218" y="171" fill="#64748B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Custom Expo plugin, Notifee &amp; 120s re-alert</text>
+
+    <rect x="24" y="192" width="492" height="34" rx="8" fill="#0B1120" stroke="#1E293B" />
+    <circle cx="40" cy="209" r="3.5" fill="#10B981" />
+    <text x="54" y="213" fill="#E2E8F0" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">10 Languages &amp; 4 Themes</text>
+    <text x="218" y="213" fill="#64748B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Auto RTL/LTR, Medical/Calm/Fresh/Dark themes</text>
+
+    <rect x="24" y="234" width="492" height="34" rx="8" fill="#0B1120" stroke="#1E293B" />
+    <circle cx="40" cy="251" r="3.5" fill="#818CF8" />
+    <text x="54" y="255" fill="#E2E8F0" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Private Health Vault</text>
+    <text x="218" y="255" fill="#64748B" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Vitals tracker, medical archive, doctor notes &amp; OTA</text>
+
+    <!-- Bottom Tech Pills -->
+    <g transform="translate(24, 282)">
+      <rect x="0" y="0" width="76" height="22" rx="5" fill="#1E293B" />
+      <text x="38" y="14.5" text-anchor="middle" fill="#BAE6FD" font-family="Consolas, monospace" font-size="10.5">Expo 57</text>
+
+      <rect x="84" y="0" width="112" height="22" rx="5" fill="#1E293B" />
+      <text x="140" y="14.5" text-anchor="middle" fill="#BAE6FD" font-family="Consolas, monospace" font-size="10.5">React Native</text>
+
+      <rect x="204" y="0" width="74" height="22" rx="5" fill="#1E293B" />
+      <text x="241" y="14.5" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, monospace" font-size="10.5">Notifee</text>
+
+      <rect x="286" y="0" width="84" height="22" rx="5" fill="#1E293B" />
+      <text x="328" y="14.5" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, monospace" font-size="10.5">EAS Build</text>
+
+      <rect x="378" y="0" width="114" height="22" rx="5" fill="#1E293B" />
+      <text x="435" y="14.5" text-anchor="middle" fill="#FDE68A" font-family="Consolas, monospace" font-size="10.5">Offline-First</text>
+    </g>
+  </g>
+
+  <!-- CARD 2: RIGHT TOP (AL-GALAA PLATFORM) -->
+  <g transform="translate(594, 76)">
+    <rect width="370" height="152" rx="14" fill="#101829" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="1" y="1" width="368" height="3.5" rx="2" fill="#38BDF8" />
+
+    <text x="22" y="30" fill="#38BDF8" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PRODUCTION WEB &amp; CMS</text>
+    <text x="22" y="58" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="800">Al-Galaa Platform</text>
+    <text x="22" y="82" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">High-speed local SEO static web platform with a</text>
+    <text x="22" y="100" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12.5">custom admin dashboard &amp; live complaints API.</text>
+
+    <g transform="translate(22, 116)">
+      <rect x="0" y="0" width="68" height="22" rx="5" fill="#1E293B" />
+      <text x="34" y="14.5" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, monospace" font-size="10">Node.js</text>
+      <rect x="76" y="0" width="84" height="22" rx="5" fill="#1E293B" />
+      <text x="118" y="14.5" text-anchor="middle" fill="#FDE68A" font-family="Consolas, monospace" font-size="10">JavaScript</text>
+      <rect x="168" y="0" width="84" height="22" rx="5" fill="#1E293B" />
+      <text x="210" y="14.5" text-anchor="middle" fill="#FDBA74" font-family="Consolas, monospace" font-size="10">Cloudflare</text>
+      <rect x="260" y="0" width="64" height="22" rx="5" fill="#1E293B" />
+      <text x="292" y="14.5" text-anchor="middle" fill="#BAE6FD" font-family="Consolas, monospace" font-size="10">REST API</text>
+    </g>
+  </g>
+
+  <!-- CARD 3: RIGHT BOTTOM-LEFT (MAQALA GALAA) -->
+  <g transform="translate(594, 244)">
+    <rect width="177" height="152" rx="14" fill="#101829" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="1" y="1" width="175" height="3.5" rx="2" fill="#F43F5E" />
+
+    <text x="18" y="30" fill="#FDA4AF" font-family="Consolas, monospace" font-size="10" font-weight="700">LARAVEL FULL-STACK</text>
+    <text x="18" y="56" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="800">Maqala Galaa</text>
+    <text x="18" y="80" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Backend &amp; frontend</text>
+    <text x="18" y="97" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">content platform with</text>
+    <text x="18" y="114" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Blade &amp; SQL schema.</text>
+    <text x="18" y="138" fill="#64748B" font-family="Consolas, monospace" font-size="10">PHP · Laravel · SQL</text>
+  </g>
+
+  <!-- CARD 4: RIGHT BOTTOM-RIGHT (SMART NOTES + FILE 113) -->
+  <g transform="translate(787, 244)">
+    <rect width="177" height="152" rx="14" fill="#101829" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="1" y="1" width="175" height="3.5" rx="2" fill="#818CF8" />
+
+    <text x="18" y="30" fill="#A5B4FC" font-family="Consolas, monospace" font-size="10" font-weight="700">WEB APPS &amp; LAB</text>
+    <text x="18" y="56" fill="#F8FAFC" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="800">Smart Notes</text>
+    <text x="18" y="80" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">Dark-mode AI lecture</text>
+    <text x="18" y="97" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">assistant + interactive</text>
+    <text x="18" y="114" fill="#94A3B8" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="12">web apps (File #113).</text>
+    <text x="18" y="138" fill="#64748B" font-family="Consolas, monospace" font-size="10">Tailwind · ES6+ · UI</text>
+  </g>
+</svg>
