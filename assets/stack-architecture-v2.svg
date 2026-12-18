@@ -1,0 +1,93 @@
+<svg width="1000" height="310" viewBox="0 0 1000 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1000" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0806" />
+      <stop offset="100%" stop-color="#140E09" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1.5" y="1.5" width="997" height="307" rx="18" fill="url(#abg)" stroke="#292017" stroke-width="1.5" />
+
+  <!-- Section Header -->
+  <text x="36" y="42" fill="#F59E0B" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">02 // TECHNICAL ARCHITECTURE &amp; STACK</text>
+  <rect x="796" y="24" width="168" height="24" rx="12" fill="#17110B" stroke="#2D2218" />
+  <text x="880" y="40" text-anchor="middle" fill="#A8A29E" font-family="Consolas, monospace" font-size="10.5" font-weight="600">END-TO-END STACK</text>
+  <line x1="36" y1="58" x2="964" y2="58" stroke="#292017" stroke-width="1" />
+
+  <!-- COLUMN 1: MOBILE -->
+  <g transform="translate(36, 76)">
+    <rect width="218" height="202" rx="12" fill="#15100A" stroke="#292017" />
+    <rect x="1" y="1" width="216" height="3.5" rx="2" fill="#F59E0B" />
+    <text x="18" y="30" fill="#FBBF24" font-family="Consolas, monospace" font-size="10.5" font-weight="700">01 · MOBILE</text>
+    <text x="18" y="52" fill="#FFFBEB" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="800">React Native &amp; Expo</text>
+
+    <line x1="18" y1="66" x2="200" y2="66" stroke="#292017" />
+
+    <text x="18" y="90" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Expo SDK 57 / RN 0.86</text>
+    <text x="18" y="106" fill="#78716C" font-family="Consolas, monospace" font-size="10">Standalone Android &amp; Web</text>
+
+    <text x="18" y="132" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Notifee &amp; Config Plugins</text>
+    <text x="18" y="148" fill="#78716C" font-family="Consolas, monospace" font-size="10">Full-Screen Exact Alarms</text>
+
+    <text x="18" y="174" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">EAS Build &amp; Offline Sync</text>
+    <text x="18" y="190" fill="#78716C" font-family="Consolas, monospace" font-size="10">AsyncStorage · FileSystem</text>
+  </g>
+
+  <!-- COLUMN 2: FRONTEND -->
+  <g transform="translate(273, 76)">
+    <rect width="218" height="202" rx="12" fill="#15100A" stroke="#292017" />
+    <rect x="1" y="1" width="216" height="3.5" rx="2" fill="#EA580C" />
+    <text x="18" y="30" fill="#FB923C" font-family="Consolas, monospace" font-size="10.5" font-weight="700">02 · FRONTEND</text>
+    <text x="18" y="52" fill="#FFFBEB" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="800">Modern Web UI</text>
+
+    <line x1="18" y1="66" x2="200" y2="66" stroke="#292017" />
+
+    <text x="18" y="90" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">React · JS (ES6+) · TS</text>
+    <text x="18" y="106" fill="#78716C" font-family="Consolas, monospace" font-size="10">Component Architecture</text>
+
+    <text x="18" y="132" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Tailwind CSS &amp; CSS3</text>
+    <text x="18" y="148" fill="#78716C" font-family="Consolas, monospace" font-size="10">Responsive RTL/LTR Design</text>
+
+    <text x="18" y="174" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Static &amp; SEO Engines</text>
+    <text x="18" y="190" fill="#78716C" font-family="Consolas, monospace" font-size="10">Fast Load · Clean Markup</text>
+  </g>
+
+  <!-- COLUMN 3: BACKEND -->
+  <g transform="translate(510, 76)">
+    <rect width="218" height="202" rx="12" fill="#15100A" stroke="#292017" />
+    <rect x="1" y="1" width="216" height="3.5" rx="2" fill="#FDE68A" />
+    <text x="18" y="30" fill="#FDE68A" font-family="Consolas, monospace" font-size="10.5" font-weight="700">03 · BACKEND</text>
+    <text x="18" y="52" fill="#FFFBEB" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="800">APIs &amp; Databases</text>
+
+    <line x1="18" y1="66" x2="200" y2="66" stroke="#292017" />
+
+    <text x="18" y="90" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Node.js &amp; REST APIs</text>
+    <text x="18" y="106" fill="#78716C" font-family="Consolas, monospace" font-size="10">Custom Admin Panels &amp; CMS</text>
+
+    <text x="18" y="132" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">PHP &amp; Laravel 12</text>
+    <text x="18" y="148" fill="#78716C" font-family="Consolas, monospace" font-size="10">Sanctum Auth · MVC Systems</text>
+
+    <text x="18" y="174" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">MySQL &amp; Local Storage</text>
+    <text x="18" y="190" fill="#78716C" font-family="Consolas, monospace" font-size="10">Structured Data Pipelines</text>
+  </g>
+
+  <!-- COLUMN 4: DEPLOY & OPS -->
+  <g transform="translate(746, 76)">
+    <rect width="218" height="202" rx="12" fill="#15100A" stroke="#292017" />
+    <rect x="1" y="1" width="216" height="3.5" rx="2" fill="#D97706" />
+    <text x="18" y="30" fill="#F59E0B" font-family="Consolas, monospace" font-size="10.5" font-weight="700">04 · CLOUD &amp; OPS</text>
+    <text x="18" y="52" fill="#FFFBEB" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="800">Deploy &amp; Tooling</text>
+
+    <line x1="18" y1="66" x2="200" y2="66" stroke="#292017" />
+
+    <text x="18" y="90" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Cloudflare &amp; Vercel</text>
+    <text x="18" y="106" fill="#78716C" font-family="Consolas, monospace" font-size="10">Workers · Edge · Pages</text>
+
+    <text x="18" y="132" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Render &amp; GitHub Actions</text>
+    <text x="18" y="148" fill="#78716C" font-family="Consolas, monospace" font-size="10">Automated Workflows &amp; CI</text>
+
+    <text x="18" y="174" fill="#F5F5F4" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Git &amp; patch-package</text>
+    <text x="18" y="190" fill="#78716C" font-family="Consolas, monospace" font-size="10">Clean Releases &amp; QA</text>
+  </g>
+</svg>
