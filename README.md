@@ -73,6 +73,7 @@ Hi, I'm **Mohamed Ibrahem** — a **Full-Stack Web & Mobile App Developer** base
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
+| [**Nabd AI (`MedReminder`)**](https://github.com/Mohamed224466/MedReminder) | Offline-first Arabic medication & health assistant mobile app with custom Android full-screen exact alarms, speech alerts & OTA updates. | `React Native` `Expo` `Notifee` `EAS` |
 | [**Al-Galaa Platform**](https://github.com/Mohamed224466/algalaa) | Official SEO-optimized business website with a custom admin dashboard and direct complaints API. | `Node.js` `JavaScript` `CSS` `Cloudflare` |
 | [**Maqala Galaa**](https://github.com/Mohamed224466/maqala-galaa) | Full-stack web platform with a Laravel backend, SQL database, and custom frontend. | `PHP` `Laravel` `Blade` `SQL` `JS` |
 | [**Smart Lecture Notes**](https://github.com/Mohamed224466/notes) | Interactive smart lecture notes and study assistant web app with modern dark UI. | `HTML` `Tailwind CSS` `JavaScript` |
