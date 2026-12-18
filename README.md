@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://mohamed224466.github.io/Nabd-AI/">
-    <img src="./assets/hero-banner-v4.svg" alt="Mohamed Ibrahem — Full-Stack Web & Expo Mobile Engineer" width="100%" />
+    <img src="./assets/hero-banner-v5.svg" alt="Mohamed Ibrahem — Full-Stack Web & Expo Mobile Engineer" width="100%" />
   </a>
 </div>
 
@@ -8,22 +8,22 @@
 
 <div align="center">
   <a href="https://mohamed224466.github.io/Nabd-AI/">
-    <img src="https://img.shields.io/badge/Nabd_AI-Try_Live_App-F59E0B?style=flat-square&labelColor=140E09" alt="Try Nabd AI Live App" />
+    <img src="https://img.shields.io/badge/Nabd_AI-Try_Live_App-F59E0B?style=flat-square&labelColor=161B22" alt="Try Nabd AI Live App" />
   </a>
   <a href="https://algalaa.com">
-    <img src="https://img.shields.io/badge/Live_Site-algalaa.com-EA580C?style=flat-square&labelColor=140E09" alt="Al-Galaa Live Website" />
+    <img src="https://img.shields.io/badge/Live_Site-algalaa.com-10B981?style=flat-square&labelColor=161B22" alt="Al-Galaa Live Website" />
   </a>
   <a href="mailto:mo6988676@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mo6988676%40gmail.com-FDE68A?style=flat-square&labelColor=140E09" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-mo6988676%40gmail.com-E6EDF3?style=flat-square&labelColor=161B22" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Mohamed224466&label=Views&color=D97706&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Mohamed224466&label=Views&color=F59E0B&style=flat-square" alt="Profile Views" />
 </div>
 
 <br />
 
 <div align="center">
   <a href="https://mohamed224466.github.io/Nabd-AI/">
-    <img src="./assets/shipped-projects-v4.svg" alt="Selected Shipped Work" width="100%" />
+    <img src="./assets/shipped-projects-v5.svg" alt="Selected Shipped Work" width="100%" />
   </a>
 </div>
 
@@ -42,7 +42,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/stack-architecture-v2.svg" alt="Technical Architecture & Stack" width="100%" />
+  <img src="./assets/stack-architecture-v3.svg" alt="Technical Architecture & Stack" width="100%" />
 </div>
 
 <br />
@@ -59,7 +59,7 @@
 
 <div align="center">
   <a href="mailto:mo6988676@gmail.com">
-    <img src="./assets/contact-cta-v2.svg" alt="Contact Mohamed Ibrahem" width="100%" />
+    <img src="./assets/contact-cta-v3.svg" alt="Contact Mohamed Ibrahem" width="100%" />
   </a>
 </div>
 
