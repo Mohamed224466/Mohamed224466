@@ -8,10 +8,10 @@
 
 <div align="center">
   <a href="https://mohamed224466.github.io/MedReminder/">
-    <img src="https://img.shields.io/badge/Nabd_AI-Live_Release_(v1.0.1)-10B981?style=flat-square&labelColor=0A0E17" alt="Nabd AI Live Release" />
+    <img src="https://img.shields.io/badge/Nabd_AI-v1.0.1_Live-10B981?style=flat-square&labelColor=0A0E17" alt="Nabd AI Live Release" />
   </a>
   <a href="https://github.com/Mohamed224466/MedReminder">
-    <img src="https://img.shields.io/badge/Flagship_Repo-MedReminder-38BDF8?style=flat-square&labelColor=0A0E17" alt="MedReminder Repo" />
+    <img src="https://img.shields.io/badge/Repo-MedReminder-38BDF8?style=flat-square&labelColor=0A0E17" alt="MedReminder Repo" />
   </a>
   <a href="mailto:mo6988676@gmail.com">
     <img src="https://img.shields.io/badge/Email-mo6988676%40gmail.com-E2E8F0?style=flat-square&labelColor=0A0E17" alt="Email" />
